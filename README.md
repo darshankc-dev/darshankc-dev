@@ -87,6 +87,8 @@ My current development interests include:
 
 ## GitHub Statistics
 
+## GitHub Statistics
+
 <p align="center">
   <img
     src="https://github-readme-stats.vercel.app/api?username=darshankc-dev&show_icons=true&theme=tokyonight&hide_border=true"
@@ -99,7 +101,6 @@ My current development interests include:
     alt="Most Used Programming Languages"
   />
 </p>
-
 ## Current Focus
 
 <p align="center">

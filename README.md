@@ -90,34 +90,9 @@ My current development interests include:
 ## GitHub Statistics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=darshankc-dev&show_icons=true&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="GitHub Statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshankc-dev&layout=compact&theme=tokyonight&hide_border=true"
-    height="180"
-    alt="Most Used Programming Languages"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=darshankc-dev&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshankc-dev&layout=compact&theme=tokyonight" width="48%" />
 </p>
-## Current Focus
-
-<p align="center">
-  <b>Java</b>
-  &nbsp;→&nbsp;
-  <b>Spring Boot</b>
-  &nbsp;→&nbsp;
-  <b>REST APIs</b>
-  &nbsp;→&nbsp;
-  <b>SQL & Databases</b>
-  &nbsp;→&nbsp;
-  <b>Backend Development</b>
-  &nbsp;→&nbsp;
-  <b>AI-Assisted Applications</b>
-</p>
-
----
 
 ## Connect With Me
 

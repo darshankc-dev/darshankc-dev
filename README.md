@@ -86,13 +86,19 @@ My current development interests include:
 ---
 
 ## GitHub Statistics
-
-## GitHub Statistics
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=darshankc-dev&show_icons=true&theme=tokyonight" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=darshankc-dev&layout=compact&theme=tokyonight" width="48%" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=darshankc-dev&show_icons=true&theme=tokyonight&hide_border=true"
+    width="48%"
+    alt="GitHub Statistics"
+  />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=darshankc-dev&layout=compact&theme=tokyonight&hide_border=true"
+    width="48%"
+    alt="Most Used Languages"
+  />
 </p>
+
 
 ## Connect With Me
 
